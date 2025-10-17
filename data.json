@@ -1,0 +1,27 @@
+{
+    "Hugo": {
+        "1": {
+            "solde": 10,
+            "solde_final": 0,
+            "niveau": 0,
+            "win": false,
+            "date": "2025-10-14 09:57:53.590301"
+        },
+        "2": {
+            "solde": 10,
+            "solde_final": 72,
+            "niveau": 3,
+            "win": true,
+            "date": "2025-10-14 09:59:37.051303"
+        }
+    },
+    "Antoine": {
+        "1": {
+            "solde": 10,
+            "solde_final": 0,
+            "niveau": 0,
+            "win": false,
+            "date": "2025-10-14 09:58:44.807453"
+        }
+    }
+}
